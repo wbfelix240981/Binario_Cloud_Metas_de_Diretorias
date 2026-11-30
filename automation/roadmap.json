@@ -281,7 +281,7 @@
    "Joab de Araújo Silva"
   ],
   "url": "https://app.clickup.com/t/86ajwp3vr",
-  "_missing_count": 770
+  "_missing_count": 771
  },
  {
   "id": "86ak6m2qf",
@@ -372,6 +372,16 @@
    "Tiago Gomes de Oliveira"
   ],
   "url": "https://app.clickup.com/t/17ttbum4w6m",
+  "_missing_count": 0
+ },
+ {
+  "id": "17ttbum5c2q",
+  "name": "Adicionar na calculadora um campo para ter um nome da estimativa (Ex: AWS) e na geração do xls adicionar o link da calculadora",
+  "status": "aberto",
+  "assignees": [
+   "Tiago Gomes de Oliveira"
+  ],
+  "url": "https://app.clickup.com/t/17ttbum5c2q",
   "_missing_count": 0
  }
 ]

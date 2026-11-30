@@ -1300,50 +1300,54 @@
      {
       "n": "Testes e validações do produto",
       "status": "in progress",
-      "due": 1795158000000,
+      "due": 1796022000000,
       "original_due": 1795676400000,
       "nova_previsao": null,
       "date_history": [
        1795676400000,
-       1795158000000
+       1795158000000,
+       1796022000000
       ],
       "id": "86agce8jh"
      },
      {
       "n": "Geração de documentação da operação",
       "status": "in progress",
-      "due": 1795762800000,
+      "due": 1796108400000,
       "original_due": 1795762800000,
       "nova_previsao": null,
       "date_history": [
-       1795762800000
+       1795762800000,
+       1796108400000
       ],
       "id": "86agce8ju"
      },
      {
       "n": "Geração de FAQ para o cliente",
       "status": "in progress",
-      "due": 1795762800000,
+      "due": 1796108400000,
       "original_due": 1795762800000,
       "nova_previsao": null,
       "date_history": [
-       1795762800000
+       1795762800000,
+       1796108400000
       ],
       "id": "86agce8k7"
      },
      {
       "n": "Apresentação para o Board da Empresa",
       "status": "backlog",
-      "due": 1796022000000,
+      "due": 1796108400000,
       "original_due": 1796022000000,
       "nova_previsao": null,
       "date_history": [
-       1796022000000
+       1796022000000,
+       1796108400000
       ],
       "id": "86agce8ku"
      },
      {
-      "n": "Apresentação para o comercial",
+      "n": "Apresentação para operação e prevendas",
       "status": "backlog",
       "due": 1796022000000,
       "original_due": 1796022000000,
@@ -1365,33 +1369,36 @@
      {
       "n": "Validação da esteira CI/CD para deploy",
       "status": "backlog",
-      "due": 1795762800000,
+      "due": 1796194800000,
       "original_due": 1795762800000,
       "nova_previsao": null,
       "date_history": [
-       1795762800000
+       1795762800000,
+       1796194800000
       ],
       "id": "17ttbum319f"
      },
      {
       "n": "Abertura de GMUD",
-      "status": "backlog",
-      "due": 1795503600000,
+      "status": "in progress",
+      "due": 1796022000000,
       "original_due": 1795503600000,
       "nova_previsao": null,
       "date_history": [
-       1795503600000
+       1795503600000,
+       1796022000000
       ],
       "id": "17ttbum319d"
      },
      {
       "n": "Passagem para produção (deploy)",
       "status": "backlog",
-      "due": 1796022000000,
+      "due": 1796194800000,
       "original_due": 1796022000000,
       "nova_previsao": null,
       "date_history": [
-       1796022000000
+       1796022000000,
+       1796194800000
       ],
       "id": "86agce8kk"
      }
@@ -1674,7 +1681,7 @@
   "fases": [
    {
     "n": "FASE01 - Planejamento",
-    "status": "in progress",
+    "status": "shipped",
     "assignee": "Raphael Fogaça",
     "due": 1795762800000,
     "id": "86akmw04m",
@@ -1692,7 +1699,7 @@
      },
      {
       "n": "Levantar requisitos",
-      "status": "in progress",
+      "status": "shipped",
       "due": 1795762800000,
       "original_due": 1795158000000,
       "nova_previsao": null,
@@ -1706,14 +1713,14 @@
    },
    {
     "n": "FASE02 - Infraestrutura",
-    "status": "in progress",
+    "status": "shipped",
     "assignee": "Guilherme Lopes / Raphael Fogaça",
     "due": 1796022000000,
     "id": "17ttbum31dg",
     "ativ": [
      {
       "n": "Conversão do script terraform para yaml",
-      "status": "in progress",
+      "status": "shipped",
       "due": 1796022000000,
       "original_due": 1796022000000,
       "nova_previsao": null,
@@ -1733,7 +1740,7 @@
     "ativ": [
      {
       "n": "Realizar testes de deploy do yaml (SaaS)",
-      "status": "backlog",
+      "status": "shipped",
       "due": 1796194800000,
       "original_due": 1796194800000,
       "nova_previsao": null,
@@ -1744,7 +1751,7 @@
      },
      {
       "n": "Realizar testes da primeira ingestão e consulta",
-      "status": "backlog",
+      "status": "in progress",
       "due": 1796367600000,
       "original_due": 1796367600000,
       "nova_previsao": null,
@@ -2016,12 +2023,12 @@
     "n": "Fase 4 - v1 e Esteira de QA",
     "status": "in progress",
     "assignee": "Nathan de Moraes Valim Francisco",
-    "due": 1795762800000,
+    "due": 1796194800000,
     "id": "86akbhw3d",
     "ativ": [
      {
       "n": "Disponibilizar funcao Openstack -> Openstack",
-      "status": "in progress",
+      "status": "in review",
       "due": 1794985200000,
       "original_due": 1794380400000,
       "nova_previsao": null,
@@ -2057,7 +2064,7 @@
      },
      {
       "n": "Testar VMware -> Openstack",
-      "status": "in progress",
+      "status": "shipped",
       "due": 1795590000000,
       "original_due": 1795158000000,
       "nova_previsao": null,
@@ -2081,7 +2088,7 @@
      },
      {
       "n": "Geração de FAQ para o cliente",
-      "status": "in progress",
+      "status": "shipped",
       "due": 1795762800000,
       "original_due": 1795762800000,
       "nova_previsao": null,
@@ -2103,52 +2110,44 @@
      },
      {
       "n": "Testes e validações do produto",
-      "status": "backlog",
-      "due": 1795762800000,
+      "status": "in test",
+      "due": 1796194800000,
       "original_due": 1795503600000,
       "nova_previsao": null,
       "date_history": [
        1795503600000,
-       1795762800000
+       1795762800000,
+       1796194800000
       ],
       "id": "86akbhw3r"
      },
      {
       "n": "Passagem de bastão Operacao",
-      "status": "backlog",
-      "due": 1795762800000,
+      "status": "in planning",
+      "due": 1796367600000,
       "original_due": 1795762800000,
       "nova_previsao": null,
       "date_history": [
-       1795762800000
+       1795762800000,
+       1796367600000
       ],
       "id": "86akbhw5e"
      },
      {
-      "n": "Apresentação para o Board da Empresa",
-      "status": "backlog",
-      "due": 1795762800000,
-      "original_due": 1795762800000,
-      "nova_previsao": null,
-      "date_history": [
-       1795762800000
-      ],
-      "id": "86akbhw66"
-     },
-     {
       "n": "Apresentação para o comercial",
-      "status": "backlog",
-      "due": 1795762800000,
+      "status": "in planning",
+      "due": 1796367600000,
       "original_due": 1795762800000,
       "nova_previsao": null,
       "date_history": [
-       1795762800000
+       1795762800000,
+       1796367600000
       ],
       "id": "86akbhw68"
      },
      {
       "n": "Precificação do produto",
-      "status": "backlog",
+      "status": "shipped",
       "due": 1795158000000,
       "original_due": 1795158000000,
       "nova_previsao": null,
@@ -2161,99 +2160,97 @@
    },
    {
     "n": "Fase 5 - Criar Integrações Externas (Próximas Versões)",
-    "status": "backlog",
+    "status": "in planning",
     "assignee": "Nathan de Moraes Valim Francisco",
-    "due": null,
+    "due": 1798009200000,
     "id": "86akbhu0v",
     "ativ": [
      {
-      "n": "Criar api de integração entre RedHat e a ferramenta",
+      "n": "Criar api de integração entre Nutanix e a ferramenta",
       "status": "backlog",
-      "due": null,
-      "original_due": null,
+      "due": 1797836400000,
+      "original_due": 1797836400000,
       "nova_previsao": null,
-      "date_history": [],
+      "date_history": [
+       1797836400000
+      ],
       "id": "86akbj6p5"
      },
      {
-      "n": "Testar RedHat -> Openstack",
+      "n": "Testar Nutanix -> Openstack",
       "status": "backlog",
-      "due": null,
-      "original_due": null,
+      "due": 1798009200000,
+      "original_due": 1798009200000,
       "nova_previsao": null,
-      "date_history": [],
+      "date_history": [
+       1798009200000
+      ],
       "id": "86akbj6pd"
-     },
-     {
-      "n": "Criar api de integração entre Canonical e a ferramenta",
-      "status": "backlog",
-      "due": null,
-      "original_due": null,
-      "nova_previsao": null,
-      "date_history": [],
-      "id": "86akbj6pk"
-     },
-     {
-      "n": "Testar Canonical -> Openstack",
-      "status": "backlog",
-      "due": null,
-      "original_due": null,
-      "nova_previsao": null,
-      "date_history": [],
-      "id": "86akbj6pn"
      },
      {
       "n": "Criar api de integração entre AWS e a ferramenta",
       "status": "backlog",
-      "due": null,
-      "original_due": null,
+      "due": 1797836400000,
+      "original_due": 1797836400000,
       "nova_previsao": null,
-      "date_history": [],
+      "date_history": [
+       1797836400000
+      ],
       "id": "86akbj6pt"
      },
      {
       "n": "Testar AWS -> Openstack",
       "status": "backlog",
-      "due": null,
-      "original_due": null,
+      "due": 1798009200000,
+      "original_due": 1798009200000,
       "nova_previsao": null,
-      "date_history": [],
+      "date_history": [
+       1798009200000
+      ],
       "id": "86akbj6q1"
      },
      {
       "n": "Criar api de integração entre GCP e a ferramenta",
       "status": "backlog",
-      "due": null,
-      "original_due": null,
+      "due": 1797836400000,
+      "original_due": 1797836400000,
       "nova_previsao": null,
-      "date_history": [],
+      "date_history": [
+       1797836400000
+      ],
       "id": "86akbj6qa"
      },
      {
       "n": "Testa GCP -> Openstack",
       "status": "backlog",
-      "due": null,
-      "original_due": null,
+      "due": 1798009200000,
+      "original_due": 1798009200000,
       "nova_previsao": null,
-      "date_history": [],
+      "date_history": [
+       1798009200000
+      ],
       "id": "86akbj6qg"
      },
      {
       "n": "Criar api de integração entre Azzure e a ferramenta",
       "status": "backlog",
-      "due": null,
-      "original_due": null,
+      "due": 1797836400000,
+      "original_due": 1797836400000,
       "nova_previsao": null,
-      "date_history": [],
+      "date_history": [
+       1797836400000
+      ],
       "id": "86akbj6qn"
      },
      {
       "n": "Testar  Azzure -> Openstack",
       "status": "backlog",
-      "due": null,
-      "original_due": null,
+      "due": 1798009200000,
+      "original_due": 1798009200000,
       "nova_previsao": null,
-      "date_history": [],
+      "date_history": [
+       1798009200000
+      ],
       "id": "86akbj6qt"
      }
     ]
