@@ -281,7 +281,7 @@
    "Joab de Araújo Silva"
   ],
   "url": "https://app.clickup.com/t/86ajwp3vr",
-  "_missing_count": 771
+  "_missing_count": 772
  },
  {
   "id": "86ak6m2qf",
@@ -326,7 +326,7 @@
  {
   "id": "17ttbum1vdp",
   "name": "Console / Financeiro /Custo Acumulado /Custo médio valores que não estão claros e os calculos lineares não representa o consumo mensal.",
-  "status": "aberto",
+  "status": "concluído",
   "assignees": [
    "Tiago Gomes de Oliveira",
    "Rodney Botelho"
@@ -337,7 +337,7 @@
  {
   "id": "17ttbum2x62",
   "name": "Desativar o Backup de Volume conforme orientação CSE como um \"modulo\" que não funciona.",
-  "status": "aberto",
+  "status": "revisando",
   "assignees": [
    "Tiago Gomes de Oliveira"
   ],
