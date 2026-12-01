@@ -2511,9 +2511,7 @@
       "date_history": [
        1795158000000
       ],
-      "id": "86aknxqzy",
-      "nota": "Atendimento Magalu",
-      "fora_pct": true
+      "id": "86aknxqzy"
      },
      {
       "n": "srv-nvme-17",
@@ -2603,7 +2601,9 @@
        1797577200000,
        1798700400000
       ],
-      "id": "86aknxx9t"
+      "id": "86aknxx9t",
+      "nota": "Atendimento Magalu",
+      "fora_pct": true
      },
      {
       "n": "srv-hdd-02",
