@@ -171,7 +171,7 @@ def get_custom_field_value(task_id, field_name):
 # Regra: a descrição da tarefa no ClickUp contém "Atendimento Magalu" (qualquer caixa/acento),
 # ou o id da tarefa está na lista fixa abaixo (usada enquanto a descrição não é preenchida no ClickUp).
 NOTA_MAGALU = "Atendimento Magalu"
-NOTA_MAGALU_IDS_FIXOS = {"86agc87hj", "86aknxqyc", "86aknxqzy"}  # br-sp-02-node06, srv-nvme-15, srv-nvme-16
+NOTA_MAGALU_IDS_FIXOS = {"86agc87hj", "86aknxqyc", "86aknxx9t"}  # br-sp-02-node06, srv-nvme-15, srv-hdd-01
 
 
 def _sem_acento(txt):
