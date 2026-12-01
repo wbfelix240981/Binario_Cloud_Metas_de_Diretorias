@@ -1,5 +1,5 @@
 {
- "last_sync_utc": "2026-12-01T10:30:38.725755+00:00",
+ "last_sync_utc": "2026-12-01T13:05:44.471005+00:00",
  "projetos": [
   {
    "key": "neugebauer",
@@ -3413,8 +3413,8 @@
       },
       {
        "n": "Assinatura da TEP",
-       "status": "in progress",
-       "raw_status": "em andamento",
+       "status": "shipped",
+       "raw_status": "fechado",
        "assignee": "Diogo Lerison",
        "due": 1793343600000,
        "original_due": 1793343600000,
@@ -3422,8 +3422,8 @@
        "nova_previsao": null,
        "depth": 0,
        "id": "86ak5ec3z",
-       "u": 1795694710197,
-       "dc": null
+       "u": 1796127820331,
+       "dc": 1796127809575
       }
      ]
     },
@@ -6134,8 +6134,8 @@
       },
       {
        "n": "Validar cenários de segurança do SSO",
-       "status": "in progress",
-       "raw_status": "em andamento",
+       "status": "in review",
+       "raw_status": "revisando",
        "assignee": "Joab de Araújo Silva",
        "due": 1795762800000,
        "original_due": 1795762800000,
@@ -6143,13 +6143,13 @@
        "nova_previsao": null,
        "depth": 1,
        "id": "86aktnjuf",
-       "u": 1794421832304,
+       "u": 1796130319978,
        "dc": null
       },
       {
        "n": "Validar SSO em ambiente produtivo/região integrada",
-       "status": "in progress",
-       "raw_status": "em andamento",
+       "status": "in review",
+       "raw_status": "revisando",
        "assignee": "Joab de Araújo Silva",
        "due": 1795762800000,
        "original_due": 1795762800000,
@@ -6157,7 +6157,7 @@
        "nova_previsao": null,
        "depth": 1,
        "id": "86aktnk69",
-       "u": 1794421835651,
+       "u": 1796130343299,
        "dc": null
       },
       {

@@ -1335,6 +1335,18 @@
       "id": "86agce8k7"
      },
      {
+      "n": "Apresentação para operação e prevendas",
+      "status": "in progress",
+      "due": 1796108400000,
+      "original_due": 1796022000000,
+      "nova_previsao": null,
+      "date_history": [
+       1796022000000,
+       1796108400000
+      ],
+      "id": "86agce8mc"
+     },
+     {
       "n": "Apresentação para o Board da Empresa",
       "status": "backlog",
       "due": 1796108400000,
@@ -1345,17 +1357,6 @@
        1796108400000
       ],
       "id": "86agce8ku"
-     },
-     {
-      "n": "Apresentação para operação e prevendas",
-      "status": "backlog",
-      "due": 1796022000000,
-      "original_due": 1796022000000,
-      "nova_previsao": null,
-      "date_history": [
-       1796022000000
-      ],
-      "id": "86agce8mc"
      }
     ]
    },
@@ -1380,13 +1381,14 @@
      },
      {
       "n": "Abertura de GMUD",
-      "status": "in progress",
-      "due": 1796022000000,
+      "status": "shipped",
+      "due": 1796108400000,
       "original_due": 1795503600000,
       "nova_previsao": null,
       "date_history": [
        1795503600000,
-       1796022000000
+       1796022000000,
+       1796108400000
       ],
       "id": "17ttbum319d"
      },
@@ -1733,7 +1735,7 @@
    },
    {
     "n": "FASE04 - QA e Homologação",
-    "status": "backlog",
+    "status": "in progress",
     "assignee": "Raphael Fogaça",
     "due": 1796367600000,
     "id": "17ttbum31em",
