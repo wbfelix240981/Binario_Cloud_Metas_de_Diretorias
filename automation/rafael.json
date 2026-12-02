@@ -1690,6 +1690,24 @@
     "id": "86ag5vp15",
     "ativ": [
      {
+      "n": "Adição node 06 ambiente novo",
+      "status": "backlog",
+      "due": null,
+      "original_due": null,
+      "nova_previsao": null,
+      "date_history": [],
+      "id": "86ak7yqe5"
+     },
+     {
+      "n": "Adição node 03 ambiente novo",
+      "status": "backlog",
+      "due": null,
+      "original_due": null,
+      "nova_previsao": null,
+      "date_history": [],
+      "id": "86ak7yq5j"
+     },
+     {
       "n": "Adição node 07 ambiente novo",
       "status": "shipped",
       "due": 1789369200000,
@@ -1794,51 +1812,20 @@
     ]
    },
    {
-    "n": "FASE05 - Descomissionamento Final",
+    "n": "Adição node 01 ambiente novo",
     "status": "backlog",
-    "assignee": "—",
+    "assignee": "Luiz Fernando Justino Silva",
     "due": null,
-    "id": "86ak7y8an",
-    "ativ": [
-     {
-      "n": "Remoção dos últimos nodes do cluster",
-      "status": "backlog",
-      "due": null,
-      "original_due": 1789110000000,
-      "nova_previsao": null,
-      "date_history": [
-       1789110000000
-      ],
-      "id": "86ag6zd62"
-     },
-     {
-      "n": "Adição node 03 ambiente novo",
-      "status": "backlog",
-      "due": null,
-      "original_due": null,
-      "nova_previsao": null,
-      "date_history": [],
-      "id": "86ak7yq5j"
-     },
-     {
-      "n": "Adição node 06 ambiente novo",
-      "status": "backlog",
-      "due": null,
-      "original_due": null,
-      "nova_previsao": null,
-      "date_history": [],
-      "id": "86ak7yqe5"
-     },
-     {
-      "n": "Adição node 01 ambiente novo",
-      "status": "backlog",
-      "due": null,
-      "original_due": null,
-      "nova_previsao": null,
-      "date_history": [],
-      "id": "86ak7yqgg"
-     }
-    ]
+    "id": "86ak7yqgg",
+    "ativ": []
+   },
+   {
+    "n": "Remoção dos últimos nodes do cluster",
+    "status": "backlog",
+    "assignee": "Joab de Araújo Silva / Luiz Fernando Justino Silva",
+    "due": null,
+    "id": "86ag6zd62",
+    "ativ": []
    }
   ]
  },
