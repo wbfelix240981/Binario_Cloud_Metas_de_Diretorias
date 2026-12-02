@@ -2082,10 +2082,10 @@
      },
      {
       "n": "br-sp-02-node18",
-      "status": "blocked",
+      "status": "in progress",
       "due": 1797577200000,
       "original_due": 1793343600000,
-      "nova_previsao": 1795158000000,
+      "nova_previsao": null,
       "date_history": [
        1793343600000,
        1795158000000,
@@ -2454,7 +2454,7 @@
      },
      {
       "n": "srv-nvme-12",
-      "status": "backlog",
+      "status": "blocked",
       "due": 1797577200000,
       "original_due": 1793948400000,
       "nova_previsao": 1795158000000,
@@ -2491,7 +2491,7 @@
      },
      {
       "n": "srv-nvme-15",
-      "status": "blocked",
+      "status": "backlog",
       "due": null,
       "original_due": 1795158000000,
       "nova_previsao": null,
@@ -2593,7 +2593,7 @@
      },
      {
       "n": "srv-hdd-01",
-      "status": "backlog",
+      "status": "blocked",
       "due": 1797577200000,
       "original_due": 1797577200000,
       "nova_previsao": 1798700400000,
@@ -2610,10 +2610,11 @@
       "status": "backlog",
       "due": 1796972400000,
       "original_due": 1796972400000,
-      "nova_previsao": 1797577200000,
+      "nova_previsao": 1798786800000,
       "date_history": [
        1796972400000,
-       1797577200000
+       1797577200000,
+       1798786800000
       ],
       "id": "86aknxxa8"
      },
@@ -2622,22 +2623,24 @@
       "status": "backlog",
       "due": 1796367600000,
       "original_due": 1796367600000,
-      "nova_previsao": 1796972400000,
+      "nova_previsao": 1798182000000,
       "date_history": [
        1796367600000,
-       1796972400000
+       1796972400000,
+       1798182000000
       ],
       "id": "86aknxxar"
      },
      {
       "n": "srv-hdd-04",
-      "status": "backlog",
+      "status": "in progress",
       "due": 1795158000000,
       "original_due": 1795158000000,
-      "nova_previsao": 1796367600000,
+      "nova_previsao": 1797577200000,
       "date_history": [
        1795158000000,
-       1796367600000
+       1796367600000,
+       1797577200000
       ],
       "id": "86aknxxb6"
      },
