@@ -1690,6 +1690,15 @@
     "id": "86ag5vp15",
     "ativ": [
      {
+      "n": "Adição node 01 ambiente novo",
+      "status": "backlog",
+      "due": null,
+      "original_due": null,
+      "nova_previsao": null,
+      "date_history": [],
+      "id": "86ak7yqgg"
+     },
+     {
       "n": "Adição node 06 ambiente novo",
       "status": "backlog",
       "due": null,
@@ -1786,14 +1795,6 @@
       "id": "17ttbum5k11"
      }
     ]
-   },
-   {
-    "n": "Adição node 01 ambiente novo",
-    "status": "backlog",
-    "assignee": "Luiz Fernando Justino Silva",
-    "due": null,
-    "id": "86ak7yqgg",
-    "ativ": []
    },
    {
     "n": "Remoção dos últimos nodes do cluster",
