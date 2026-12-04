@@ -2030,7 +2030,7 @@
     "ativ": [
      {
       "n": "Disponibilizar funcao Openstack -> Openstack",
-      "status": "in review",
+      "status": "shipped",
       "due": 1794985200000,
       "original_due": 1794380400000,
       "nova_previsao": null,
@@ -2054,7 +2054,7 @@
      },
      {
       "n": "Testar função Openstack -> Openstack",
-      "status": "backlog",
+      "status": "in test",
       "due": 1795158000000,
       "original_due": 1794553200000,
       "nova_previsao": null,
@@ -2191,7 +2191,7 @@
      },
      {
       "n": "Criar api de integração entre AWS e a ferramenta",
-      "status": "backlog",
+      "status": "in planning",
       "due": 1797836400000,
       "original_due": 1797836400000,
       "nova_previsao": null,
