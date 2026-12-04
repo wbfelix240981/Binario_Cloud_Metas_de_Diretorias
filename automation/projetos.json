@@ -1,5 +1,5 @@
 {
- "last_sync_utc": "2026-12-03T22:53:15.614527+00:00",
+ "last_sync_utc": "2026-12-04T01:44:18.316877+00:00",
  "projetos": [
   {
    "key": "neugebauer",
@@ -3704,11 +3704,11 @@
     },
     {
      "n": "Fase 3 - Pleion - Execução técnica - Gerenciado",
-     "status": "in progress",
-     "raw_status": "em andamento",
+     "status": "backlog",
+     "raw_status": "aberto",
      "assignee": "José Maria Ferreira da Silva / Augusto Rossi",
      "due": 1797922800000,
-     "u": 1793808234053,
+     "u": 1796342171411,
      "id": "86ak5evkm",
      "ativ": [
       {
@@ -4654,12 +4654,65 @@
      ]
     },
     {
+     "n": "Fase 4 - Encerramento",
+     "status": "shipped",
+     "raw_status": "fechado",
+     "assignee": "Diogo Lerison / Priscila de Fatima Sotério Ferreira",
+     "due": 1791961200000,
+     "u": 1795610222269,
+     "id": "86akekhzb",
+     "ativ": [
+      {
+       "n": "Elaboração da TEP",
+       "status": "shipped",
+       "raw_status": "fechado",
+       "assignee": "Diogo Lerison / Priscila de Fatima Sotério Ferreira",
+       "due": 1792566000000,
+       "original_due": 1792566000000,
+       "alarme_limpo_due": null,
+       "nova_previsao": null,
+       "depth": 0,
+       "id": "86akekhzv",
+       "u": 1792610996864,
+       "dc": 1792610996864
+      },
+      {
+       "n": "Assinatura da TEP",
+       "status": "shipped",
+       "raw_status": "fechado",
+       "assignee": "Diogo Lerison",
+       "due": 1793343600000,
+       "original_due": 1793343600000,
+       "alarme_limpo_due": null,
+       "nova_previsao": null,
+       "depth": 0,
+       "id": "86akekhzw",
+       "u": 1793281564044,
+       "dc": 1793281564044
+      },
+      {
+       "n": "Envio da documentação técnica",
+       "status": "in progress",
+       "raw_status": "em andamento",
+       "assignee": "Diogo Lerison",
+       "due": 1793343600000,
+       "original_due": 1793343600000,
+       "alarme_limpo_due": null,
+       "nova_previsao": null,
+       "depth": 0,
+       "id": "86akekj0k",
+       "u": 1795610336045,
+       "dc": null
+      }
+     ]
+    },
+    {
      "n": "Fase 3 - Execução (APM) - Gerenciado",
-     "status": "in progress",
-     "raw_status": "em andamento",
+     "status": "waiting",
+     "raw_status": "aguardando retorno",
      "assignee": "Priscila de Fatima Sotério Ferreira / Augusto Rossi / José Maria Ferreira da Silva",
      "due": 1801551600000,
-     "u": 1796083641291,
+     "u": 1796341525121,
      "id": "86akekhzc",
      "ativ": [
       {
@@ -4902,8 +4955,8 @@
       },
       {
        "n": "VM's",
-       "status": "in progress",
-       "raw_status": "em andamento",
+       "status": "waiting",
+       "raw_status": "aguardando retorno",
        "assignee": "José Maria Ferreira da Silva / Augusto Rossi",
        "due": 1801551600000,
        "original_due": 1801551600000,
@@ -4911,7 +4964,7 @@
        "nova_previsao": null,
        "depth": 0,
        "id": "86akekhzr",
-       "u": 1794605089188,
+       "u": 1796341506375,
        "dc": null
       },
       {
@@ -4972,8 +5025,8 @@
       },
       {
        "n": "SRV05?",
-       "status": "in progress",
-       "raw_status": "em andamento",
+       "status": "waiting",
+       "raw_status": "aguardando retorno",
        "assignee": "Priscila de Fatima Sotério Ferreira / Augusto Rossi / José Maria Ferreira da Silva",
        "due": 1801551600000,
        "original_due": 1801551600000,
@@ -4981,7 +5034,7 @@
        "nova_previsao": null,
        "depth": 1,
        "id": "86aktj75c",
-       "u": 1793803356792,
+       "u": 1796341484228,
        "dc": null
       },
       {
@@ -5137,59 +5190,6 @@
        "id": "86akekj3m",
        "u": 1795101067031,
        "dc": 1795101065959
-      }
-     ]
-    },
-    {
-     "n": "Fase 4 - Encerramento",
-     "status": "shipped",
-     "raw_status": "fechado",
-     "assignee": "Diogo Lerison / Priscila de Fatima Sotério Ferreira",
-     "due": 1791961200000,
-     "u": 1795610222269,
-     "id": "86akekhzb",
-     "ativ": [
-      {
-       "n": "Elaboração da TEP",
-       "status": "shipped",
-       "raw_status": "fechado",
-       "assignee": "Diogo Lerison / Priscila de Fatima Sotério Ferreira",
-       "due": 1792566000000,
-       "original_due": 1792566000000,
-       "alarme_limpo_due": null,
-       "nova_previsao": null,
-       "depth": 0,
-       "id": "86akekhzv",
-       "u": 1792610996864,
-       "dc": 1792610996864
-      },
-      {
-       "n": "Assinatura da TEP",
-       "status": "shipped",
-       "raw_status": "fechado",
-       "assignee": "Diogo Lerison",
-       "due": 1793343600000,
-       "original_due": 1793343600000,
-       "alarme_limpo_due": null,
-       "nova_previsao": null,
-       "depth": 0,
-       "id": "86akekhzw",
-       "u": 1793281564044,
-       "dc": 1793281564044
-      },
-      {
-       "n": "Envio da documentação técnica",
-       "status": "in progress",
-       "raw_status": "em andamento",
-       "assignee": "Diogo Lerison",
-       "due": 1793343600000,
-       "original_due": 1793343600000,
-       "alarme_limpo_due": null,
-       "nova_previsao": null,
-       "depth": 0,
-       "id": "86akekj0k",
-       "u": 1795610336045,
-       "dc": null
       }
      ]
     }
@@ -5366,12 +5366,65 @@
      ]
     },
     {
+     "n": "Fase 4 - Encerramento",
+     "status": "shipped",
+     "raw_status": "fechado",
+     "assignee": "Priscila de Fatima Sotério Ferreira",
+     "due": 1791961200000,
+     "u": 1793195282833,
+     "id": "86akekg4y",
+     "ativ": [
+      {
+       "n": "Elaboração da TEP",
+       "status": "shipped",
+       "raw_status": "fechado",
+       "assignee": "Priscila de Fatima Sotério Ferreira",
+       "due": 1792393200000,
+       "original_due": 1792393200000,
+       "alarme_limpo_due": null,
+       "nova_previsao": null,
+       "depth": 0,
+       "id": "86akekg5m",
+       "u": 1792611578121,
+       "dc": 1792611361476
+      },
+      {
+       "n": "Assinatura da TEP",
+       "status": "shipped",
+       "raw_status": "fechado",
+       "assignee": "Priscila de Fatima Sotério Ferreira",
+       "due": 1792393200000,
+       "original_due": 1792393200000,
+       "alarme_limpo_due": null,
+       "nova_previsao": null,
+       "depth": 0,
+       "id": "86akekg5n",
+       "u": 1793120396675,
+       "dc": 1793120396675
+      },
+      {
+       "n": "Faturamento",
+       "status": "shipped",
+       "raw_status": "fechado",
+       "assignee": "Priscila de Fatima Sotério Ferreira",
+       "due": 1792393200000,
+       "original_due": 1792393200000,
+       "alarme_limpo_due": null,
+       "nova_previsao": null,
+       "depth": 0,
+       "id": "86akruatg",
+       "u": 1792763034672,
+       "dc": 1792763034672
+      }
+     ]
+    },
+    {
      "n": "Fase 3 - Execução (AmigoTech) - Gerenciado",
-     "status": "in progress",
-     "raw_status": "em andamento",
+     "status": "backlog",
+     "raw_status": "aberto",
      "assignee": "José Maria Ferreira da Silva / Augusto Rossi",
      "due": 1798700400000,
-     "u": 1796219550030,
+     "u": 1796342268952,
      "id": "86akekg50",
      "ativ": [
       {
@@ -5725,59 +5778,6 @@
        "dc": 1793137477480
       }
      ]
-    },
-    {
-     "n": "Fase 4 - Encerramento",
-     "status": "shipped",
-     "raw_status": "fechado",
-     "assignee": "Priscila de Fatima Sotério Ferreira",
-     "due": 1791961200000,
-     "u": 1793195282833,
-     "id": "86akekg4y",
-     "ativ": [
-      {
-       "n": "Elaboração da TEP",
-       "status": "shipped",
-       "raw_status": "fechado",
-       "assignee": "Priscila de Fatima Sotério Ferreira",
-       "due": 1792393200000,
-       "original_due": 1792393200000,
-       "alarme_limpo_due": null,
-       "nova_previsao": null,
-       "depth": 0,
-       "id": "86akekg5m",
-       "u": 1792611578121,
-       "dc": 1792611361476
-      },
-      {
-       "n": "Assinatura da TEP",
-       "status": "shipped",
-       "raw_status": "fechado",
-       "assignee": "Priscila de Fatima Sotério Ferreira",
-       "due": 1792393200000,
-       "original_due": 1792393200000,
-       "alarme_limpo_due": null,
-       "nova_previsao": null,
-       "depth": 0,
-       "id": "86akekg5n",
-       "u": 1793120396675,
-       "dc": 1793120396675
-      },
-      {
-       "n": "Faturamento",
-       "status": "shipped",
-       "raw_status": "fechado",
-       "assignee": "Priscila de Fatima Sotério Ferreira",
-       "due": 1792393200000,
-       "original_due": 1792393200000,
-       "alarme_limpo_due": null,
-       "nova_previsao": null,
-       "depth": 0,
-       "id": "86akruatg",
-       "u": 1792763034672,
-       "dc": 1792763034672
-      }
-     ]
     }
    ]
   },
@@ -5867,101 +5867,6 @@
        "id": "86akn4ah8",
        "u": 1792008409795,
        "dc": 1792008409795
-      }
-     ]
-    },
-    {
-     "n": "Fase 3 - Execução",
-     "status": "in progress",
-     "raw_status": "em andamento",
-     "assignee": "Augusto Rossi / José Maria Ferreira da Silva",
-     "due": 1797318000000,
-     "u": 1795613124412,
-     "id": "17ttbukwjw7",
-     "ativ": [
-      {
-       "n": "Disponibilizar VMs",
-       "status": "shipped",
-       "raw_status": "fechado",
-       "assignee": "Augusto Rossi / José Maria Ferreira da Silva",
-       "due": 1792047600000,
-       "original_due": 1792047600000,
-       "alarme_limpo_due": null,
-       "nova_previsao": null,
-       "depth": 0,
-       "id": "17ttbukwjw9",
-       "u": 1792170017987,
-       "dc": 1792096061590
-      },
-      {
-       "n": "Configurar 1 firewall",
-       "status": "shipped",
-       "raw_status": "fechado",
-       "assignee": "Augusto Rossi / José Maria Ferreira da Silva",
-       "due": 1792047600000,
-       "original_due": 1792047600000,
-       "alarme_limpo_due": null,
-       "nova_previsao": null,
-       "depth": 0,
-       "id": "17ttbukwjwa",
-       "u": 1792170023159,
-       "dc": 1792096059400
-      },
-      {
-       "n": "1 IP público",
-       "status": "shipped",
-       "raw_status": "fechado",
-       "assignee": "Augusto Rossi / José Maria Ferreira da Silva",
-       "due": 1792047600000,
-       "original_due": 1792047600000,
-       "alarme_limpo_due": null,
-       "nova_previsao": null,
-       "depth": 0,
-       "id": "17ttbukwjwb",
-       "u": 1792170026583,
-       "dc": 1792096057107
-      },
-      {
-       "n": "Definir Política de backup",
-       "status": "shipped",
-       "raw_status": "fechado",
-       "assignee": "Augusto Rossi / José Maria Ferreira da Silva",
-       "due": 1792047600000,
-       "original_due": 1792047600000,
-       "alarme_limpo_due": null,
-       "nova_previsao": null,
-       "depth": 0,
-       "id": "17ttbukwjwc",
-       "u": 1792170029706,
-       "dc": 1792096054879
-      },
-      {
-       "n": "Configurar BC-Backup",
-       "status": "shipped",
-       "raw_status": "fechado",
-       "assignee": "Augusto Rossi / José Maria Ferreira da Silva",
-       "due": 1791961200000,
-       "original_due": 1791961200000,
-       "alarme_limpo_due": null,
-       "nova_previsao": 1792047600000,
-       "depth": 0,
-       "id": "17ttbukwjwd",
-       "u": 1792097353187,
-       "dc": 1792097116461
-      },
-      {
-       "n": "Configurar monitoramento",
-       "status": "in progress",
-       "raw_status": "em andamento",
-       "assignee": "Augusto Rossi / José Maria Ferreira da Silva",
-       "due": 1797750000000,
-       "original_due": 1797750000000,
-       "alarme_limpo_due": null,
-       "nova_previsao": null,
-       "depth": 0,
-       "id": "17ttbukwjwe",
-       "u": 1795613282572,
-       "dc": null
       }
      ]
     },
@@ -6082,6 +5987,101 @@
        "id": "17ttbukyhbq",
        "u": 1793997606676,
        "dc": 1793997606676
+      }
+     ]
+    },
+    {
+     "n": "Fase 3 - Execução",
+     "status": "blocked",
+     "raw_status": "bloqueada",
+     "assignee": "Augusto Rossi / José Maria Ferreira da Silva",
+     "due": 1797318000000,
+     "u": 1796341360371,
+     "id": "17ttbukwjw7",
+     "ativ": [
+      {
+       "n": "Disponibilizar VMs",
+       "status": "shipped",
+       "raw_status": "fechado",
+       "assignee": "Augusto Rossi / José Maria Ferreira da Silva",
+       "due": 1792047600000,
+       "original_due": 1792047600000,
+       "alarme_limpo_due": null,
+       "nova_previsao": null,
+       "depth": 0,
+       "id": "17ttbukwjw9",
+       "u": 1792170017987,
+       "dc": 1792096061590
+      },
+      {
+       "n": "Configurar 1 firewall",
+       "status": "shipped",
+       "raw_status": "fechado",
+       "assignee": "Augusto Rossi / José Maria Ferreira da Silva",
+       "due": 1792047600000,
+       "original_due": 1792047600000,
+       "alarme_limpo_due": null,
+       "nova_previsao": null,
+       "depth": 0,
+       "id": "17ttbukwjwa",
+       "u": 1792170023159,
+       "dc": 1792096059400
+      },
+      {
+       "n": "1 IP público",
+       "status": "shipped",
+       "raw_status": "fechado",
+       "assignee": "Augusto Rossi / José Maria Ferreira da Silva",
+       "due": 1792047600000,
+       "original_due": 1792047600000,
+       "alarme_limpo_due": null,
+       "nova_previsao": null,
+       "depth": 0,
+       "id": "17ttbukwjwb",
+       "u": 1792170026583,
+       "dc": 1792096057107
+      },
+      {
+       "n": "Definir Política de backup",
+       "status": "shipped",
+       "raw_status": "fechado",
+       "assignee": "Augusto Rossi / José Maria Ferreira da Silva",
+       "due": 1792047600000,
+       "original_due": 1792047600000,
+       "alarme_limpo_due": null,
+       "nova_previsao": null,
+       "depth": 0,
+       "id": "17ttbukwjwc",
+       "u": 1792170029706,
+       "dc": 1792096054879
+      },
+      {
+       "n": "Configurar BC-Backup",
+       "status": "shipped",
+       "raw_status": "fechado",
+       "assignee": "Augusto Rossi / José Maria Ferreira da Silva",
+       "due": 1791961200000,
+       "original_due": 1791961200000,
+       "alarme_limpo_due": null,
+       "nova_previsao": 1792047600000,
+       "depth": 0,
+       "id": "17ttbukwjwd",
+       "u": 1792097353187,
+       "dc": 1792097116461
+      },
+      {
+       "n": "Configurar monitoramento",
+       "status": "backlog",
+       "raw_status": "aberto",
+       "assignee": "Augusto Rossi / José Maria Ferreira da Silva",
+       "due": 1797750000000,
+       "original_due": 1797750000000,
+       "alarme_limpo_due": null,
+       "nova_previsao": null,
+       "depth": 0,
+       "id": "17ttbukwjwe",
+       "u": 1796342219806,
+       "dc": null
       }
      ]
     }
