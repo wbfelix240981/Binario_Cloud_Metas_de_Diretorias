@@ -1,5 +1,5 @@
 {
- "last_sync_utc": "2026-12-07T13:40:09.752122+00:00",
+ "last_sync_utc": "2026-12-07T22:32:16.328953+00:00",
  "projetos": [
   {
    "key": "neugebauer",
@@ -6246,8 +6246,8 @@
       },
       {
        "n": "Ajustes Mesa TI",
-       "status": "blocked",
-       "raw_status": "bloqueada",
+       "status": "in progress",
+       "raw_status": "em andamento",
        "assignee": "Guilherme Lopes / Tiago Gomes de Oliveira",
        "due": 1796972400000,
        "original_due": 1796972400000,
@@ -6255,7 +6255,7 @@
        "nova_previsao": null,
        "depth": 0,
        "id": "86aktqp06",
-       "u": 1796648434083,
+       "u": 1796675272808,
        "dc": null
       },
       {
@@ -6274,8 +6274,8 @@
       },
       {
        "n": "Liberar acesso dos usuários do Mesa TI",
-       "status": "blocked",
-       "raw_status": "bloqueada",
+       "status": "in progress",
+       "raw_status": "em andamento",
        "assignee": "Guilherme Lopes",
        "due": 1796972400000,
        "original_due": 1796972400000,
@@ -6283,13 +6283,13 @@
        "nova_previsao": null,
        "depth": 1,
        "id": "17ttbukw475",
-       "u": 1796130371835,
+       "u": 1796675269131,
        "dc": null
       },
       {
        "n": "Aguardando retorno técnico Blazon",
-       "status": "waiting",
-       "raw_status": "aguardando retorno",
+       "status": "shipped",
+       "raw_status": "concluído",
        "assignee": "Wagner Bento Felix",
        "due": 1796626800000,
        "original_due": 1796626800000,
@@ -6297,8 +6297,8 @@
        "nova_previsao": null,
        "depth": 1,
        "id": "17ttbum1xer",
-       "u": 1796648439360,
-       "dc": null
+       "u": 1796675265892,
+       "dc": 1796675265892
       },
       {
        "n": "Consolidar a federação do Keystone nos templates do director",
