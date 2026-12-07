@@ -1,5 +1,5 @@
 {
- "last_sync_utc": "2026-12-07T12:39:17.336909+00:00",
+ "last_sync_utc": "2026-12-07T13:40:09.752122+00:00",
  "projetos": [
   {
    "key": "neugebauer",
@@ -6246,8 +6246,8 @@
       },
       {
        "n": "Ajustes Mesa TI",
-       "status": "in progress",
-       "raw_status": "em andamento",
+       "status": "blocked",
+       "raw_status": "bloqueada",
        "assignee": "Guilherme Lopes / Tiago Gomes de Oliveira",
        "due": 1796972400000,
        "original_due": 1796972400000,
@@ -6255,7 +6255,7 @@
        "nova_previsao": null,
        "depth": 0,
        "id": "86aktqp06",
-       "u": 1796130365065,
+       "u": 1796648434083,
        "dc": null
       },
       {
@@ -6288,8 +6288,8 @@
       },
       {
        "n": "Aguardando retorno técnico Blazon",
-       "status": "backlog",
-       "raw_status": "aberto",
+       "status": "waiting",
+       "raw_status": "aguardando retorno",
        "assignee": "Wagner Bento Felix",
        "due": 1796626800000,
        "original_due": 1796626800000,
@@ -6297,7 +6297,7 @@
        "nova_previsao": null,
        "depth": 1,
        "id": "17ttbum1xer",
-       "u": 1796130377540,
+       "u": 1796648439360,
        "dc": null
       },
       {
@@ -6587,8 +6587,8 @@
      "ativ": [
       {
        "n": "Validar acessos e endpoints das regiões Canonical",
-       "status": "in progress",
-       "raw_status": "em andamento",
+       "status": "shipped",
+       "raw_status": "fechado",
        "assignee": "Wagner Bento Felix / Joab de Araújo Silva",
        "due": 1796972400000,
        "original_due": 1796972400000,
@@ -6596,13 +6596,13 @@
        "nova_previsao": null,
        "depth": 0,
        "id": "86aktqvyc",
-       "u": 1796130564138,
-       "dc": null
+       "u": 1796648867855,
+       "dc": 1796648867855
       },
       {
        "n": "Validar endpoint Fortaleza;",
        "status": "shipped",
-       "raw_status": "concluído",
+       "raw_status": "fechado",
        "assignee": "Joab de Araújo Silva",
        "due": 1795158000000,
        "original_due": 1795158000000,
@@ -6610,13 +6610,13 @@
        "nova_previsao": null,
        "depth": 1,
        "id": "17ttbukzwen",
-       "u": 1795631550877,
-       "dc": 1795631550877
+       "u": 1796648867855,
+       "dc": 1796648867855
       },
       {
        "n": "Validar endpoint São Paulo DR;",
-       "status": "blocked",
-       "raw_status": "bloqueada",
+       "status": "shipped",
+       "raw_status": "fechado",
        "assignee": "Joab de Araújo Silva",
        "due": 1796281200000,
        "original_due": 1796281200000,
@@ -6624,13 +6624,13 @@
        "nova_previsao": null,
        "depth": 1,
        "id": "17ttbukzwev",
-       "u": 1796130552524,
-       "dc": null
+       "u": 1796648867855,
+       "dc": 1796648867855
       },
       {
        "n": "Validar endpoint São Paulo;",
        "status": "shipped",
-       "raw_status": "concluído",
+       "raw_status": "fechado",
        "assignee": "Joab de Araújo Silva",
        "due": 1795158000000,
        "original_due": 1795158000000,
@@ -6638,13 +6638,13 @@
        "nova_previsao": null,
        "depth": 1,
        "id": "17ttbukzwer",
-       "u": 1795712682390,
-       "dc": 1795712682390
+       "u": 1796648867855,
+       "dc": 1796648867855
       },
       {
        "n": "Validar Endpoint Porto Alegre;",
        "status": "shipped",
-       "raw_status": "concluído",
+       "raw_status": "fechado",
        "assignee": "Joab de Araújo Silva",
        "due": 1795158000000,
        "original_due": 1795158000000,
@@ -6652,8 +6652,8 @@
        "nova_previsao": null,
        "depth": 1,
        "id": "17ttbukzwep",
-       "u": 1795631554207,
-       "dc": 1795631554207
+       "u": 1796648867855,
+       "dc": 1796648867855
       },
       {
        "n": "Liberar acesso externo ao MySQL para a BC Data API",
@@ -6839,8 +6839,8 @@
       },
       {
        "n": "Liberar firewall e acesso externo conforme domínio e local de hospedagem",
-       "status": "waiting",
-       "raw_status": "aguardando retorno",
+       "status": "shipped",
+       "raw_status": "concluído",
        "assignee": "Wagner Bento Felix",
        "due": 1793948400000,
        "original_due": 1793948400000,
@@ -6848,8 +6848,8 @@
        "nova_previsao": null,
        "depth": 0,
        "id": "86aktqwaa",
-       "u": 1794424049638,
-       "dc": null
+       "u": 1796648857883,
+       "dc": 1796648857883
       },
       {
        "n": "Apresentar calculadora ao time do Portal",
