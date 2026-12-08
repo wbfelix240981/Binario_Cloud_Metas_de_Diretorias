@@ -1,5 +1,5 @@
 {
- "last_sync_utc": "2026-12-08T13:18:19.297721+00:00",
+ "last_sync_utc": "2026-12-08T21:12:11.998646+00:00",
  "projetos": [
   {
    "key": "neugebauer",
@@ -6245,7 +6245,7 @@
        "dc": 1792783827165
       },
       {
-       "n": "Ajustes Mesa TI",
+       "n": "Integração Mesa TI / Blazon",
        "status": "in progress",
        "raw_status": "em andamento",
        "assignee": "Guilherme Lopes / Tiago Gomes de Oliveira",
@@ -6255,7 +6255,7 @@
        "nova_previsao": null,
        "depth": 0,
        "id": "86aktqp06",
-       "u": 1796675272808,
+       "u": 1796741994279,
        "dc": null
       },
       {
@@ -6520,8 +6520,8 @@
       },
       {
        "n": "Exportação de dados em PDF e JSON - BCAPI",
-       "status": "backlog",
-       "raw_status": "aberto",
+       "status": "in progress",
+       "raw_status": "em andamento",
        "assignee": "Guilherme Soares Gomes da Silva",
        "due": 1796972400000,
        "original_due": 1796972400000,
@@ -6529,13 +6529,13 @@
        "nova_previsao": null,
        "depth": 0,
        "id": "17ttbum5fka",
-       "u": 1796131019090,
+       "u": 1796742025023,
        "dc": null
       },
       {
        "n": "Exportação de dados em CSV, PDF e Jason - Mesa_TI",
-       "status": "backlog",
-       "raw_status": "aberto",
+       "status": "in planning",
+       "raw_status": "planejamento",
        "assignee": "Guilherme Lopes",
        "due": 1796972400000,
        "original_due": 1796972400000,
@@ -6543,7 +6543,7 @@
        "nova_previsao": null,
        "depth": 0,
        "id": "17ttbum5fkf",
-       "u": 1796130872395,
+       "u": 1796742027902,
        "dc": null
       },
       {
@@ -6571,7 +6571,7 @@
        "nova_previsao": null,
        "depth": 0,
        "id": "17ttbum5fra",
-       "u": 1796131941216,
+       "u": 1796742041161,
        "dc": null
       }
      ]
@@ -6727,8 +6727,8 @@
       },
       {
        "n": "Deploy + Validação",
-       "status": "in progress",
-       "raw_status": "em andamento",
+       "status": "shipped",
+       "raw_status": "concluído",
        "assignee": "Guilherme Soares Gomes da Silva",
        "due": 1794553200000,
        "original_due": 1794553200000,
@@ -6736,8 +6736,8 @@
        "nova_previsao": null,
        "depth": 1,
        "id": "86aktpv3n",
-       "u": 1795713909326,
-       "dc": null
+       "u": 1796742054231,
+       "dc": 1796742054231
       },
       {
        "n": "Começar coleta Porto Alegre",
@@ -6755,8 +6755,8 @@
       },
       {
        "n": "Deploy + Validação",
-       "status": "in progress",
-       "raw_status": "em andamento",
+       "status": "shipped",
+       "raw_status": "concluído",
        "assignee": "Guilherme Soares Gomes da Silva",
        "due": 1794553200000,
        "original_due": 1794553200000,
@@ -6764,8 +6764,8 @@
        "nova_previsao": null,
        "depth": 1,
        "id": "86aktpv8h",
-       "u": 1795713906440,
-       "dc": null
+       "u": 1796742056646,
+       "dc": 1796742056646
       },
       {
        "n": "Criar o seletor de região no painel de consumo",
@@ -6878,6 +6878,20 @@
        "id": "17ttbum5fqg",
        "u": 1796131641739,
        "dc": 1796131641739
+      },
+      {
+       "n": "Inclusão das Novas regiões no Trusted_Dashboard",
+       "status": "in progress",
+       "raw_status": "em andamento",
+       "assignee": "Wagner Bento Felix",
+       "due": 1796972400000,
+       "original_due": 1796972400000,
+       "alarme_limpo_due": null,
+       "nova_previsao": null,
+       "depth": 0,
+       "id": "17ttbum73f5",
+       "u": 1796742114007,
+       "dc": null
       }
      ]
     },
