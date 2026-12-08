@@ -1692,33 +1692,36 @@
      {
       "n": "Adição node 01 ambiente novo",
       "status": "backlog",
-      "due": 1798700400000,
+      "due": 1814338800000,
       "original_due": 1798700400000,
       "nova_previsao": null,
       "date_history": [
-       1798700400000
+       1798700400000,
+       1814338800000
       ],
       "id": "86ak7yqgg"
      },
      {
       "n": "Adição node 06 ambiente novo",
       "status": "backlog",
-      "due": 1798700400000,
+      "due": 1814338800000,
       "original_due": 1798700400000,
       "nova_previsao": null,
       "date_history": [
-       1798700400000
+       1798700400000,
+       1814338800000
       ],
       "id": "86ak7yqe5"
      },
      {
       "n": "Adição node 03 ambiente novo",
       "status": "backlog",
-      "due": 1798700400000,
+      "due": 1814338800000,
       "original_due": 1798700400000,
       "nova_previsao": null,
       "date_history": [
-       1798700400000
+       1798700400000,
+       1814338800000
       ],
       "id": "86ak7yq5j"
      },
