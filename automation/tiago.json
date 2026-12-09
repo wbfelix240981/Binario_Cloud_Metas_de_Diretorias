@@ -2023,7 +2023,7 @@
    },
    {
     "n": "Fase 4 - v1 e Esteira de QA",
-    "status": "in progress",
+    "status": "shipped",
     "assignee": "Nathan de Moraes Valim Francisco",
     "due": 1796194800000,
     "id": "86akbhw3d",
@@ -2054,7 +2054,7 @@
      },
      {
       "n": "Testar função Openstack -> Openstack",
-      "status": "in test",
+      "status": "shipped",
       "due": 1795158000000,
       "original_due": 1794553200000,
       "nova_previsao": null,
@@ -2101,7 +2101,7 @@
      },
      {
       "n": "Passagem para produção",
-      "status": "in test",
+      "status": "shipped",
       "due": 1795417200000,
       "original_due": 1795417200000,
       "nova_previsao": null,
@@ -2112,7 +2112,7 @@
      },
      {
       "n": "Testes e validações do produto",
-      "status": "in test",
+      "status": "shipped",
       "due": 1796194800000,
       "original_due": 1795503600000,
       "nova_previsao": null,
@@ -2125,7 +2125,7 @@
      },
      {
       "n": "Passagem de bastão Operacao",
-      "status": "in planning",
+      "status": "shipped",
       "due": 1796367600000,
       "original_due": 1795762800000,
       "nova_previsao": null,
@@ -2137,7 +2137,7 @@
      },
      {
       "n": "Apresentação para o comercial",
-      "status": "in planning",
+      "status": "shipped",
       "due": 1796367600000,
       "original_due": 1795762800000,
       "nova_previsao": null,
@@ -2162,36 +2162,38 @@
    },
    {
     "n": "Fase 5 - Criar Integrações Externas (Próximas Versões)",
-    "status": "in planning",
+    "status": "in progress",
     "assignee": "Nathan de Moraes Valim Francisco",
-    "due": 1798009200000,
+    "due": 1801206000000,
     "id": "86akbhu0v",
     "ativ": [
      {
       "n": "Criar api de integração entre Nutanix e a ferramenta",
       "status": "backlog",
-      "due": 1797836400000,
+      "due": 1800601200000,
       "original_due": 1797836400000,
       "nova_previsao": null,
       "date_history": [
-       1797836400000
+       1797836400000,
+       1800601200000
       ],
       "id": "86akbj6p5"
      },
      {
       "n": "Testar Nutanix -> Openstack",
       "status": "backlog",
-      "due": 1798009200000,
+      "due": 1801206000000,
       "original_due": 1798009200000,
       "nova_previsao": null,
       "date_history": [
-       1798009200000
+       1798009200000,
+       1801206000000
       ],
       "id": "86akbj6pd"
      },
      {
       "n": "Criar api de integração entre AWS e a ferramenta",
-      "status": "in planning",
+      "status": "in progress",
       "due": 1797836400000,
       "original_due": 1797836400000,
       "nova_previsao": null,
@@ -2214,46 +2216,61 @@
      {
       "n": "Criar api de integração entre GCP e a ferramenta",
       "status": "backlog",
-      "due": 1797836400000,
+      "due": 1799823600000,
       "original_due": 1797836400000,
       "nova_previsao": null,
       "date_history": [
-       1797836400000
+       1797836400000,
+       1799823600000
       ],
       "id": "86akbj6qa"
      },
      {
       "n": "Testa GCP -> Openstack",
       "status": "backlog",
-      "due": 1798009200000,
+      "due": 1799996400000,
       "original_due": 1798009200000,
       "nova_previsao": null,
       "date_history": [
-       1798009200000
+       1798009200000,
+       1799996400000
       ],
       "id": "86akbj6qg"
      },
      {
       "n": "Criar api de integração entre Azzure e a ferramenta",
       "status": "backlog",
-      "due": 1797836400000,
+      "due": 1800428400000,
       "original_due": 1797836400000,
       "nova_previsao": null,
       "date_history": [
-       1797836400000
+       1797836400000,
+       1800428400000
       ],
       "id": "86akbj6qn"
      },
      {
       "n": "Testar  Azzure -> Openstack",
       "status": "backlog",
+      "due": 1800601200000,
+      "original_due": 1798009200000,
+      "nova_previsao": null,
+      "date_history": [
+       1798009200000,
+       1800601200000
+      ],
+      "id": "86akbj6qt"
+     },
+     {
+      "n": "Adequação para migracoes simultaneas",
+      "status": "in progress",
       "due": 1798009200000,
       "original_due": 1798009200000,
       "nova_previsao": null,
       "date_history": [
        1798009200000
       ],
-      "id": "86akbj6qt"
+      "id": "17ttbum79nb"
      }
     ]
    }

@@ -1224,8 +1224,8 @@
       "id": "86ajutt8e"
      },
      {
-      "n": "Novembro - Medição: 00,000%",
-      "status": "backlog",
+      "n": "Novembro - Medição: 99,985%",
+      "status": "shipped",
       "due": 1796454000000,
       "original_due": 1796022000000,
       "nova_previsao": null,
@@ -1370,8 +1370,8 @@
       "id": "86ajutt99"
      },
      {
-      "n": "Novembro - Medição: 00,0%",
-      "status": "backlog",
+      "n": "Novembro - Medição: 97%",
+      "status": "shipped",
       "due": 1796454000000,
       "original_due": 1796022000000,
       "nova_previsao": null,
@@ -2683,7 +2683,7 @@
  {
   "num": 8,
   "id": "86afcpbtq",
-  "status": "in progress",
+  "status": "shipped",
   "due": 1798700400000,
   "name": "Elevar disponibilidade e capacidade operacional da infraestrutura cloud no trimestre",
   "short": "Melhorias no Ambiente - Nuvem",
@@ -2738,14 +2738,14 @@
    },
    {
     "n": "FASE02 - Melhoria da Resiliência",
-    "status": "in progress",
+    "status": "shipped",
     "assignee": "Leonardo Gomes Jorge Gonçalez",
     "due": 1788159600000,
     "id": "86ag5vtnu",
     "ativ": [
      {
       "n": "Melhorias no monitoramento e dashboards",
-      "status": "in progress",
+      "status": "shipped",
       "due": 1795762800000,
       "original_due": 1795762800000,
       "nova_previsao": null,

@@ -1,5 +1,5 @@
 {
- "last_sync_utc": "2026-12-09T12:21:33.030709+00:00",
+ "last_sync_utc": "2026-12-09T19:14:45.180011+00:00",
  "projetos": [
   {
    "key": "neugebauer",
@@ -7054,31 +7054,6 @@
    "url": "https://app.clickup.com/3080406/v/li/901329173422",
    "fases": [
     {
-     "n": "Piloto",
-     "status": "in progress",
-     "raw_status": "em andamento",
-     "assignee": "Brunno Leonardo Borges Lopes",
-     "due": 1796022000000,
-     "u": 1796276976397,
-     "id": "86akq9jjw",
-     "ativ": [
-      {
-       "n": "Homologação (Grupo de teste)",
-       "status": "in progress",
-       "raw_status": "em andamento",
-       "assignee": "Brunno Leonardo Borges Lopes",
-       "due": null,
-       "original_due": null,
-       "alarme_limpo_due": null,
-       "nova_previsao": null,
-       "depth": 0,
-       "id": "86akq9mh0",
-       "u": 1794604561178,
-       "dc": null
-      }
-     ]
-    },
-    {
      "n": "Implantação",
      "status": "shipped",
      "raw_status": "fechado",
@@ -7396,6 +7371,31 @@
        "id": "86akqahtp",
        "u": 1790705883753,
        "dc": 1790705883753
+      }
+     ]
+    },
+    {
+     "n": "Piloto",
+     "status": "shipped",
+     "raw_status": "fechado",
+     "assignee": "Brunno Leonardo Borges Lopes",
+     "due": 1796022000000,
+     "u": 1796838649303,
+     "id": "86akq9jjw",
+     "ativ": [
+      {
+       "n": "Homologação (Grupo de teste)",
+       "status": "shipped",
+       "raw_status": "fechado",
+       "assignee": "Brunno Leonardo Borges Lopes",
+       "due": null,
+       "original_due": null,
+       "alarme_limpo_due": null,
+       "nova_previsao": null,
+       "depth": 0,
+       "id": "86akq9mh0",
+       "u": 1796838649303,
+       "dc": 1796838649303
       }
      ]
     },
