@@ -1912,7 +1912,9 @@
        1793343600000,
        1797577200000
       ],
-      "id": "86agc8787"
+      "id": "86agc8787",
+      "nota": "Atendimento Magalu",
+      "fora_pct": true
      },
      {
       "n": "br-sp-02-node02",
@@ -1968,9 +1970,7 @@
       "date_history": [
        1790751600000
       ],
-      "id": "86agc87hj",
-      "nota": "Atendimento Magalu",
-      "fora_pct": true
+      "id": "86agc87hj"
      },
      {
       "n": "br-sp-02-node07",
@@ -2055,7 +2055,7 @@
      },
      {
       "n": "br-sp-02-node18",
-      "status": "in progress",
+      "status": "shipped",
       "due": 1797577200000,
       "original_due": 1793343600000,
       "nova_previsao": null,
@@ -2207,10 +2207,11 @@
       "status": "blocked",
       "due": 1793343600000,
       "original_due": 1793343600000,
-      "nova_previsao": 1796367600000,
+      "nova_previsao": 1799650800000,
       "date_history": [
        1793343600000,
-       1796367600000
+       1796367600000,
+       1799650800000
       ],
       "id": "86agc8v3a"
      },
@@ -2620,7 +2621,7 @@
      },
      {
       "n": "srv-hdd-05",
-      "status": "in progress",
+      "status": "shipped",
       "due": 1796626800000,
       "original_due": 1793343600000,
       "nova_previsao": 1795158000000,
