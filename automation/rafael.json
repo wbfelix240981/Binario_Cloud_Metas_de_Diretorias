@@ -1964,11 +1964,12 @@
      {
       "n": "br-sp-02-node06",
       "status": "blocked",
-      "due": null,
+      "due": 1797577200000,
       "original_due": 1790751600000,
       "nova_previsao": null,
       "date_history": [
-       1790751600000
+       1790751600000,
+       1797577200000
       ],
       "id": "86agc87hj"
      },
