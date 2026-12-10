@@ -1369,7 +1369,7 @@
     "ativ": [
      {
       "n": "Validação da esteira CI/CD para deploy",
-      "status": "backlog",
+      "status": "shipped",
       "due": 1796194800000,
       "original_due": 1795762800000,
       "nova_previsao": null,
