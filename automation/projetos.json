@@ -1,5 +1,5 @@
 {
- "last_sync_utc": "2026-12-10T15:03:49.491436+00:00",
+ "last_sync_utc": "2026-12-11T02:23:11.061635+00:00",
  "projetos": [
   {
    "key": "neugebauer",
@@ -6071,8 +6071,8 @@
       },
       {
        "n": "Configurar monitoramento",
-       "status": "backlog",
-       "raw_status": "aberto",
+       "status": "blocked",
+       "raw_status": "bloqueada",
        "assignee": "Augusto Rossi / José Maria Ferreira da Silva",
        "due": 1797750000000,
        "original_due": 1797750000000,
@@ -6080,7 +6080,7 @@
        "nova_previsao": null,
        "depth": 0,
        "id": "17ttbukwjwe",
-       "u": 1796342219806,
+       "u": 1796929231304,
        "dc": null
       }
      ]
@@ -6100,8 +6100,8 @@
      "status": "in progress",
      "raw_status": "em andamento",
      "assignee": "Diogo Lerison / Wagner Bento Felix / Joab de Araújo Silva / Guilherme Lopes",
-     "due": 1796972400000,
-     "u": 1796130398406,
+     "due": 1798182000000,
+     "u": 1796938150022,
      "id": "86aktjp1b",
      "ativ": [
       {
@@ -6246,8 +6246,8 @@
       },
       {
        "n": "Integração Mesa TI / Blazon",
-       "status": "in progress",
-       "raw_status": "em andamento",
+       "status": "shipped",
+       "raw_status": "concluído",
        "assignee": "Guilherme Lopes / Tiago Gomes de Oliveira",
        "due": 1796972400000,
        "original_due": 1796972400000,
@@ -6255,8 +6255,8 @@
        "nova_previsao": null,
        "depth": 0,
        "id": "86aktqp06",
-       "u": 1796741994279,
-       "dc": null
+       "u": 1796938172360,
+       "dc": 1796938172360
       },
       {
        "n": "Definir fluxo de autenticação do Mesa TI via Blazon",
@@ -6274,8 +6274,8 @@
       },
       {
        "n": "Liberar acesso dos usuários do Mesa TI",
-       "status": "in progress",
-       "raw_status": "em andamento",
+       "status": "shipped",
+       "raw_status": "concluído",
        "assignee": "Guilherme Lopes",
        "due": 1796972400000,
        "original_due": 1796972400000,
@@ -6283,8 +6283,8 @@
        "nova_previsao": null,
        "depth": 1,
        "id": "17ttbukw475",
-       "u": 1796675269131,
-       "dc": null
+       "u": 1796938175537,
+       "dc": 1796938175537
       },
       {
        "n": "Aguardando retorno técnico Blazon",
@@ -6335,8 +6335,8 @@
      "status": "in progress",
      "raw_status": "em andamento",
      "assignee": "Guilherme Lopes / Guilherme Soares Gomes da Silva",
-     "due": 1796972400000,
-     "u": 1796130443320,
+     "due": 1798182000000,
+     "u": 1796938150022,
      "id": "86aktjp2r",
      "ativ": [
       {
@@ -6358,13 +6358,13 @@
        "status": "in progress",
        "raw_status": "em andamento",
        "assignee": "Wagner Bento Felix",
-       "due": 1796367600000,
-       "original_due": 1796367600000,
+       "due": 1797231600000,
+       "original_due": 1797231600000,
        "alarme_limpo_due": null,
        "nova_previsao": null,
        "depth": 0,
        "id": "86aktnkpp",
-       "u": 1796130451408,
+       "u": 1796938246016,
        "dc": null
       },
       {
@@ -6372,13 +6372,13 @@
        "status": "in progress",
        "raw_status": "em andamento",
        "assignee": "Wagner Bento Felix",
-       "due": 1796367600000,
-       "original_due": 1796367600000,
+       "due": 1797231600000,
+       "original_due": 1797231600000,
        "alarme_limpo_due": null,
        "nova_previsao": null,
        "depth": 0,
        "id": "86aktnkd2",
-       "u": 1796130455336,
+       "u": 1796938250722,
        "dc": null
       },
       {
@@ -6400,13 +6400,13 @@
        "status": "backlog",
        "raw_status": "aberto",
        "assignee": "Diogo Lerison / Joab de Araújo Silva",
-       "due": 1796367600000,
-       "original_due": 1796367600000,
+       "due": 1797231600000,
+       "original_due": 1797231600000,
        "alarme_limpo_due": null,
        "nova_previsao": null,
        "depth": 0,
        "id": "86aktnmwa",
-       "u": 1794421897512,
+       "u": 1796938256310,
        "dc": null
       }
      ]
@@ -6416,8 +6416,8 @@
      "status": "in progress",
      "raw_status": "em andamento",
      "assignee": "Guilherme Lopes",
-     "due": 1796972400000,
-     "u": 1796130473898,
+     "due": 1798182000000,
+     "u": 1796938150022,
      "id": "86aktjp3x",
      "ativ": [
       {
@@ -6439,13 +6439,13 @@
        "status": "in progress",
        "raw_status": "em andamento",
        "assignee": "Guilherme Lopes",
-       "due": 1796972400000,
-       "original_due": 1796972400000,
+       "due": 1798527600000,
+       "original_due": 1798527600000,
        "alarme_limpo_due": null,
        "nova_previsao": null,
        "depth": 0,
        "id": "86aktnwqw",
-       "u": 1796130484940,
+       "u": 1796938223490,
        "dc": null
       },
       {
@@ -6453,13 +6453,13 @@
        "status": "in progress",
        "raw_status": "em andamento",
        "assignee": "Guilherme Lopes",
-       "due": 1796972400000,
-       "original_due": 1796972400000,
+       "due": 1798527600000,
+       "original_due": 1798527600000,
        "alarme_limpo_due": null,
        "nova_previsao": null,
        "depth": 0,
        "id": "86aktnwvd",
-       "u": 1796130496066,
+       "u": 1796938223490,
        "dc": null
       },
       {
@@ -6467,13 +6467,13 @@
        "status": "backlog",
        "raw_status": "aberto",
        "assignee": "Wagner Bento Felix / Diogo Lerison / Guilherme Lopes / Joab de Araújo Silva",
-       "due": 1796972400000,
-       "original_due": 1796972400000,
+       "due": 1798527600000,
+       "original_due": 1798527600000,
        "alarme_limpo_due": null,
        "nova_previsao": null,
        "depth": 0,
        "id": "86aktnwvw",
-       "u": 1796130954585,
+       "u": 1796938223490,
        "dc": null
       },
       {
@@ -6523,13 +6523,13 @@
        "status": "in progress",
        "raw_status": "em andamento",
        "assignee": "Guilherme Soares Gomes da Silva",
-       "due": 1796972400000,
-       "original_due": 1796972400000,
+       "due": 1798527600000,
+       "original_due": 1798527600000,
        "alarme_limpo_due": null,
        "nova_previsao": null,
        "depth": 0,
        "id": "17ttbum5fka",
-       "u": 1796742025023,
+       "u": 1796938223490,
        "dc": null
       },
       {
@@ -6537,13 +6537,13 @@
        "status": "in planning",
        "raw_status": "planejamento",
        "assignee": "Guilherme Lopes",
-       "due": 1796972400000,
-       "original_due": 1796972400000,
+       "due": 1798527600000,
+       "original_due": 1798527600000,
        "alarme_limpo_due": null,
        "nova_previsao": null,
        "depth": 0,
        "id": "17ttbum5fkf",
-       "u": 1796742027902,
+       "u": 1796938223490,
        "dc": null
       },
       {
@@ -6565,13 +6565,13 @@
        "status": "backlog",
        "raw_status": "aberto",
        "assignee": "Guilherme Lopes / Guilherme Soares Gomes da Silva",
-       "due": 1796972400000,
-       "original_due": 1796972400000,
+       "due": 1798527600000,
+       "original_due": 1798527600000,
        "alarme_limpo_due": null,
        "nova_previsao": null,
        "depth": 0,
        "id": "17ttbum5fra",
-       "u": 1796742041161,
+       "u": 1796938223490,
        "dc": null
       }
      ]
@@ -6581,8 +6581,8 @@
      "status": "in progress",
      "raw_status": "em andamento",
      "assignee": "Diogo Lerison / Wagner Bento Felix",
-     "due": 1796972400000,
-     "u": 1796130540441,
+     "due": 1798182000000,
+     "u": 1796938150022,
      "id": "86aktjppg",
      "ativ": [
       {
@@ -6884,13 +6884,13 @@
        "status": "in progress",
        "raw_status": "em andamento",
        "assignee": "Wagner Bento Felix",
-       "due": 1796972400000,
-       "original_due": 1796972400000,
+       "due": 1797231600000,
+       "original_due": 1797231600000,
        "alarme_limpo_due": null,
        "nova_previsao": null,
        "depth": 0,
        "id": "17ttbum73f5",
-       "u": 1796742114007,
+       "u": 1796938235177,
        "dc": null
       }
      ]

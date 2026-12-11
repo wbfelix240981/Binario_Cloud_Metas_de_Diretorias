@@ -2442,7 +2442,7 @@
      },
      {
       "n": "srv-nvme-13",
-      "status": "backlog",
+      "status": "blocked",
       "due": 1795158000000,
       "original_due": 1795158000000,
       "nova_previsao": 1796367600000,
@@ -2454,7 +2454,7 @@
      },
      {
       "n": "srv-nvme-14",
-      "status": "backlog",
+      "status": "blocked",
       "due": 1795158000000,
       "original_due": 1795158000000,
       "nova_previsao": 1796367600000,

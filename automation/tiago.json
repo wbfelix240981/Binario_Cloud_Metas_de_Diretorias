@@ -1248,7 +1248,7 @@
  {
   "num": 5,
   "id": "86afcphwr",
-  "status": "in progress",
+  "status": "shipped",
   "due": 1796022000000,
   "name": "Evolução de UX do BCP",
   "short": "Refatoração Identidade Visual (UX) - BCP",
@@ -1362,7 +1362,7 @@
    },
    {
     "n": "FASE05 - Passagem para produção",
-    "status": "backlog",
+    "status": "shipped",
     "assignee": "Raphael Fogaça",
     "due": 1796626800000,
     "id": "17ttbum318z",
@@ -1394,7 +1394,7 @@
      },
      {
       "n": "Passagem para produção (deploy)",
-      "status": "backlog",
+      "status": "shipped",
       "due": 1796194800000,
       "original_due": 1796022000000,
       "nova_previsao": null,
@@ -1735,7 +1735,7 @@
    },
    {
     "n": "FASE04 - QA e Homologação",
-    "status": "in progress",
+    "status": "shipped",
     "assignee": "Raphael Fogaça",
     "due": 1796367600000,
     "id": "17ttbum31em",
@@ -1753,7 +1753,7 @@
      },
      {
       "n": "Realizar testes da primeira ingestão e consulta",
-      "status": "in progress",
+      "status": "shipped",
       "due": 1796367600000,
       "original_due": 1796367600000,
       "nova_previsao": null,
@@ -1766,14 +1766,14 @@
    },
    {
     "n": "FASE05 - Produção",
-    "status": "backlog",
+    "status": "shipped",
     "assignee": "Raphael Fogaça",
     "due": 1796713200000,
     "id": "17ttbum31f5",
     "ativ": [
      {
       "n": "Abrir GMUD para deploy",
-      "status": "backlog",
+      "status": "shipped",
       "due": 1796626800000,
       "original_due": 1796626800000,
       "nova_previsao": null,
@@ -1784,7 +1784,7 @@
      },
      {
       "n": "Validar Esteira de deploy CI/CD",
-      "status": "backlog",
+      "status": "shipped",
       "due": 1796713200000,
       "original_due": 1796713200000,
       "nova_previsao": null,
@@ -1795,7 +1795,7 @@
      },
      {
       "n": "Validar o deploy saas datalake produção via marketplace",
-      "status": "backlog",
+      "status": "shipped",
       "due": 1796713200000,
       "original_due": 1796713200000,
       "nova_previsao": null,
@@ -1806,7 +1806,7 @@
      },
      {
       "n": "Validar recurso em produção",
-      "status": "backlog",
+      "status": "shipped",
       "due": 1796713200000,
       "original_due": 1796713200000,
       "nova_previsao": null,
