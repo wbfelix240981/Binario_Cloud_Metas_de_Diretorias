@@ -1,5 +1,5 @@
 {
- "last_sync_utc": "2026-12-15T12:10:03.674913+00:00",
+ "last_sync_utc": "2026-12-15T17:41:11.346956+00:00",
  "projetos": [
   {
    "key": "neugebauer",
@@ -6369,8 +6369,8 @@
       },
       {
        "n": "Publicar e validar acesso HTTPS/443 do BCP em produção",
-       "status": "in progress",
-       "raw_status": "em andamento",
+       "status": "shipped",
+       "raw_status": "fechado",
        "assignee": "Wagner Bento Felix",
        "due": 1797231600000,
        "original_due": 1797231600000,
@@ -6378,8 +6378,8 @@
        "nova_previsao": null,
        "depth": 0,
        "id": "86aktnkd2",
-       "u": 1796938250722,
-       "dc": null
+       "u": 1797347037049,
+       "dc": 1797347037049
       },
       {
        "n": "Exibir botão de custo apenas para perfil financeiro do Cloud Plus",
