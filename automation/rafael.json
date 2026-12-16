@@ -1808,7 +1808,7 @@
    {
     "n": "Remoção dos últimos nodes do cluster",
     "status": "backlog",
-    "assignee": "Joab de Araújo Silva / Luiz Fernando Justino Silva",
+    "assignee": "Luiz Fernando Justino Silva",
     "due": null,
     "id": "86ag6zd62",
     "ativ": []
@@ -1963,7 +1963,7 @@
      },
      {
       "n": "br-sp-02-node06",
-      "status": "blocked",
+      "status": "in progress",
       "due": 1797577200000,
       "original_due": 1790751600000,
       "nova_previsao": null,
