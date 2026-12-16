@@ -1661,7 +1661,7 @@
  {
   "num": 8,
   "id": "86ajw0v6q",
-  "status": "in progress",
+  "status": "shipped",
   "due": 1797318000000,
   "name": "Estruturar o SAAS - BC Datalake",
   "short": "SAAS- BC Datalake",
@@ -1807,7 +1807,7 @@
    },
    {
     "n": "FASE06 - Gerar Documentação",
-    "status": "in review",
+    "status": "shipped",
     "assignee": "Raphael Fogaça",
     "due": 1797318000000,
     "id": "17ttbum80ud",
