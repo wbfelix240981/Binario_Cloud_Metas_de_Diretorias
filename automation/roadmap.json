@@ -281,7 +281,7 @@
    "Joab de Araújo Silva"
   ],
   "url": "https://app.clickup.com/t/86ajwp3vr",
-  "_missing_count": 844
+  "_missing_count": 845
  },
  {
   "id": "86ak6m2qf",
@@ -382,6 +382,16 @@
    "Tiago Gomes de Oliveira"
   ],
   "url": "https://app.clickup.com/t/17ttbum5c2q",
+  "_missing_count": 0
+ },
+ {
+  "id": "17ttbum8u54",
+  "name": "Criação de API da Calculadora Binatio para integração de outras ferramentas da Binario Cloud, como Command Center, CSE e sofIA",
+  "status": "aberto",
+  "assignees": [
+   "Tiago Gomes de Oliveira"
+  ],
+  "url": "https://app.clickup.com/t/17ttbum8u54",
   "_missing_count": 0
  }
 ]
