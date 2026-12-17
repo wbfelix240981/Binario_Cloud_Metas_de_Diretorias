@@ -1,5 +1,5 @@
 {
- "last_sync_utc": "2026-12-17T06:54:23.529011+00:00",
+ "last_sync_utc": "2026-12-17T12:24:00.675072+00:00",
  "projetos": [
   {
    "key": "neugebauer",
@@ -7084,21 +7084,35 @@
      "raw_status": "em andamento",
      "assignee": "Brunno Leonardo Borges Lopes",
      "due": 1796972400000,
-     "u": 1795615055073,
+     "u": 1797509364838,
      "id": "86akq9jq9",
      "ativ": [
+      {
+       "n": "Validação de ondas - Configuração do MFA",
+       "status": "in progress",
+       "raw_status": "em andamento",
+       "assignee": "Priscila de Fatima Sotério Ferreira",
+       "due": 1798182000000,
+       "original_due": 1798182000000,
+       "alarme_limpo_due": null,
+       "nova_previsao": null,
+       "depth": 0,
+       "id": "17ttbum8t4w",
+       "u": 1797509893269,
+       "dc": null
+      },
       {
        "n": "Monitoramento",
        "status": "in progress",
        "raw_status": "em andamento",
        "assignee": "Brunno Leonardo Borges Lopes",
-       "due": null,
-       "original_due": null,
+       "due": 1799996400000,
+       "original_due": 1799996400000,
        "alarme_limpo_due": null,
        "nova_previsao": null,
        "depth": 0,
        "id": "86akq9n7q",
-       "u": 1794228030555,
+       "u": 1797509969210,
        "dc": null
       },
       {
@@ -7106,13 +7120,13 @@
        "status": "in progress",
        "raw_status": "em andamento",
        "assignee": "Brunno Leonardo Borges Lopes",
-       "due": null,
-       "original_due": null,
+       "due": 1799996400000,
+       "original_due": 1799996400000,
        "alarme_limpo_due": null,
        "nova_previsao": null,
        "depth": 0,
        "id": "86akq9nad",
-       "u": 1794228033315,
+       "u": 1797509956198,
        "dc": null
       },
       {
@@ -7120,13 +7134,13 @@
        "status": "in progress",
        "raw_status": "em andamento",
        "assignee": "Brunno Leonardo Borges Lopes",
-       "due": null,
-       "original_due": null,
+       "due": 1799996400000,
+       "original_due": 1799996400000,
        "alarme_limpo_due": null,
        "nova_previsao": null,
        "depth": 0,
        "id": "86akq9ngr",
-       "u": 1794936170429,
+       "u": 1797509956198,
        "dc": null
       }
      ]
