@@ -1,5 +1,5 @@
 {
- "last_sync_utc": "2026-12-18T15:39:03.678733+00:00",
+ "last_sync_utc": "2026-12-18T20:21:06.616172+00:00",
  "projetos": [
   {
    "key": "neugebauer",
@@ -4708,11 +4708,11 @@
     },
     {
      "n": "Fase 3 - Execução (APM) - Gerenciado",
-     "status": "waiting",
-     "raw_status": "aguardando retorno",
+     "status": "blocked",
+     "raw_status": "bloqueada",
      "assignee": "Priscila de Fatima Sotério Ferreira / Augusto Rossi / José Maria Ferreira da Silva",
      "due": 1801551600000,
-     "u": 1796341525121,
+     "u": 1797621181266,
      "id": "86akekhzc",
      "ativ": [
       {
@@ -4955,8 +4955,8 @@
       },
       {
        "n": "VM's",
-       "status": "waiting",
-       "raw_status": "aguardando retorno",
+       "status": "blocked",
+       "raw_status": "bloqueada",
        "assignee": "José Maria Ferreira da Silva / Augusto Rossi",
        "due": 1801551600000,
        "original_due": 1801551600000,
@@ -4964,7 +4964,7 @@
        "nova_previsao": null,
        "depth": 0,
        "id": "86akekhzr",
-       "u": 1796341506375,
+       "u": 1797621174828,
        "dc": null
       },
       {
@@ -5025,8 +5025,8 @@
       },
       {
        "n": "SRV05?",
-       "status": "waiting",
-       "raw_status": "aguardando retorno",
+       "status": "blocked",
+       "raw_status": "bloqueada",
        "assignee": "Priscila de Fatima Sotério Ferreira / Augusto Rossi / José Maria Ferreira da Silva",
        "due": 1801551600000,
        "original_due": 1801551600000,
@@ -5034,13 +5034,13 @@
        "nova_previsao": null,
        "depth": 1,
        "id": "86aktj75c",
-       "u": 1796341484228,
+       "u": 1797621170337,
        "dc": null
       },
       {
        "n": "SRV06?",
-       "status": "in progress",
-       "raw_status": "em andamento",
+       "status": "blocked",
+       "raw_status": "bloqueada",
        "assignee": "Priscila de Fatima Sotério Ferreira / Augusto Rossi / José Maria Ferreira da Silva",
        "due": 1801551600000,
        "original_due": 1801551600000,
@@ -5048,13 +5048,13 @@
        "nova_previsao": null,
        "depth": 1,
        "id": "86aktj778",
-       "u": 1793803361372,
+       "u": 1797621170337,
        "dc": null
       },
       {
        "n": "SRV07?",
-       "status": "in progress",
-       "raw_status": "em andamento",
+       "status": "blocked",
+       "raw_status": "bloqueada",
        "assignee": "Priscila de Fatima Sotério Ferreira / Augusto Rossi / José Maria Ferreira da Silva",
        "due": 1801551600000,
        "original_due": 1801551600000,
@@ -5062,13 +5062,13 @@
        "nova_previsao": null,
        "depth": 1,
        "id": "86aktj77y",
-       "u": 1793803365638,
+       "u": 1797621170337,
        "dc": null
       },
       {
        "n": "SRV08?",
-       "status": "in progress",
-       "raw_status": "em andamento",
+       "status": "blocked",
+       "raw_status": "bloqueada",
        "assignee": "Priscila de Fatima Sotério Ferreira / Augusto Rossi / José Maria Ferreira da Silva",
        "due": 1801551600000,
        "original_due": 1801551600000,
@@ -5076,13 +5076,13 @@
        "nova_previsao": null,
        "depth": 1,
        "id": "86aktj789",
-       "u": 1793803369132,
+       "u": 1797621170337,
        "dc": null
       },
       {
        "n": "SRV09?",
-       "status": "in progress",
-       "raw_status": "em andamento",
+       "status": "blocked",
+       "raw_status": "bloqueada",
        "assignee": "Priscila de Fatima Sotério Ferreira / Augusto Rossi / José Maria Ferreira da Silva",
        "due": 1801551600000,
        "original_due": 1801551600000,
@@ -5090,13 +5090,13 @@
        "nova_previsao": null,
        "depth": 1,
        "id": "86aktj78f",
-       "u": 1793803373887,
+       "u": 1797621170337,
        "dc": null
       },
       {
        "n": "SRV10?",
-       "status": "in progress",
-       "raw_status": "em andamento",
+       "status": "blocked",
+       "raw_status": "bloqueada",
        "assignee": "Priscila de Fatima Sotério Ferreira / Augusto Rossi / José Maria Ferreira da Silva",
        "due": 1801551600000,
        "original_due": 1801551600000,
@@ -5104,7 +5104,7 @@
        "nova_previsao": null,
        "depth": 1,
        "id": "86aktj790",
-       "u": 1793803377667,
+       "u": 1797621170337,
        "dc": null
       },
       {
