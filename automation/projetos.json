@@ -1,5 +1,5 @@
 {
- "last_sync_utc": "2026-12-21T13:18:38.470974+00:00",
+ "last_sync_utc": "2026-12-21T18:39:45.163417+00:00",
  "projetos": [
   {
    "key": "neugebauer",
@@ -6217,7 +6217,7 @@
        "dc": null
       },
       {
-       "n": "Exportação de dados em CSV, PDF e Jason - Mesa_TI",
+       "n": "Exportação de dados em CSV, PDF e JSON - Mesa_TI",
        "status": "in planning",
        "raw_status": "planejamento",
        "assignee": "Guilherme Lopes",
@@ -6227,7 +6227,7 @@
        "nova_previsao": null,
        "depth": 0,
        "id": "17ttbum5fkf",
-       "u": 1796938223490,
+       "u": 1797859807671,
        "dc": null
       },
       {
@@ -7098,7 +7098,7 @@
        "nova_previsao": null,
        "depth": 0,
        "id": "17ttbum8t4w",
-       "u": 1797509893269,
+       "u": 1797863550981,
        "dc": null
       },
       {
