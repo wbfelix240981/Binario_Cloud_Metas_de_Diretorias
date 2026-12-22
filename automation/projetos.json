@@ -1,5 +1,5 @@
 {
- "last_sync_utc": "2026-12-22T01:16:11.034571+00:00",
+ "last_sync_utc": "2026-12-22T04:55:35.637394+00:00",
  "projetos": [
   {
    "key": "neugebauer",
@@ -5684,13 +5684,13 @@
        "status": "in progress",
        "raw_status": "em andamento",
        "assignee": "José Maria Ferreira da Silva / Augusto Rossi",
-       "due": 1796972400000,
-       "original_due": 1796972400000,
+       "due": 1800428400000,
+       "original_due": 1800428400000,
        "alarme_limpo_due": null,
        "nova_previsao": null,
        "depth": 0,
        "id": "86akfzp4v",
-       "u": 1794605141716,
+       "u": 1797909804179,
        "dc": null
       },
       {
@@ -5995,8 +5995,8 @@
      "status": "blocked",
      "raw_status": "bloqueada",
      "assignee": "Augusto Rossi / José Maria Ferreira da Silva",
-     "due": 1797318000000,
-     "u": 1796341360371,
+     "due": 1800428400000,
+     "u": 1797909801242,
      "id": "17ttbukwjw7",
      "ativ": [
       {
@@ -6074,13 +6074,13 @@
        "status": "blocked",
        "raw_status": "bloqueada",
        "assignee": "Augusto Rossi / José Maria Ferreira da Silva",
-       "due": 1797750000000,
-       "original_due": 1797750000000,
+       "due": 1800428400000,
+       "original_due": 1800428400000,
        "alarme_limpo_due": null,
        "nova_previsao": null,
        "depth": 0,
        "id": "17ttbukwjwe",
-       "u": 1796929231304,
+       "u": 1797909797615,
        "dc": null
       }
      ]
