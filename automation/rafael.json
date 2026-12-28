@@ -1751,25 +1751,27 @@
      {
       "n": "Adição node 02 ambiente novo",
       "status": "in progress",
-      "due": 1795158000000,
+      "due": 1799391600000,
       "original_due": 1792393200000,
       "nova_previsao": 1797577200000,
       "date_history": [
        1792393200000,
        1793948400000,
        1795762800000,
-       1797577200000
+       1797577200000,
+       1799391600000
       ],
       "id": "86ak7y8wj"
      },
      {
       "n": "Migração backup de clientes ambiente novo",
       "status": "in planning",
-      "due": 1797577200000,
+      "due": 1799391600000,
       "original_due": 1797577200000,
       "nova_previsao": null,
       "date_history": [
-       1797577200000
+       1797577200000,
+       1799391600000
       ],
       "id": "86ak7y9vf"
      },
