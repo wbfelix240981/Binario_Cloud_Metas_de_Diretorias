@@ -1,5 +1,5 @@
 {
- "last_sync_utc": "2026-12-30T07:37:27.300929+00:00",
+ "last_sync_utc": "2026-12-30T16:52:29.949808+00:00",
  "projetos": [
   {
    "key": "neugebauer",
@@ -3707,8 +3707,8 @@
      "status": "backlog",
      "raw_status": "aberto",
      "assignee": "José Maria Ferreira da Silva / Augusto Rossi",
-     "due": 1797922800000,
-     "u": 1796342171411,
+     "due": 1803452400000,
+     "u": 1798646061420,
      "id": "86ak5evkm",
      "ativ": [
       {
